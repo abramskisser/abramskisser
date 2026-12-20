@@ -1,4 +1,4 @@
-<p align="center"> $\color{blue}{\textbf{Normal, Bold and colored text}}$
+<p align="center"> $\color{Blue}{\textbf{Normal, Bold and colored text}}$
 
 
 
